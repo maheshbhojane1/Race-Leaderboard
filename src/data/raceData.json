@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "location": "San Francisco, CA",
+    "votes": 248,
+    "rating": 4.9,
+    "rank": 1,
+    "date": "2024-01-15T14:30:00Z",
+    "initials": "SJ"
+  },
+  {
+    "id": 2,
+    "name": "Mike Chen",
+    "location": "New York, NY",
+    "votes": 215,
+    "rating": 4.8,
+    "rank": 2,
+    "date": "2024-01-15T13:45:00Z",
+    "initials": "MC"
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "location": "Austin, TX",
+    "votes": 198,
+    "rating": 4.7,
+    "rank": 3,
+    "date": "2024-01-15T15:20:00Z",
+    "initials": "ER"
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "location": "Seattle, WA",
+    "votes": 182,
+    "rating": 4.6,
+    "rank": 4,
+    "date": "2024-01-15T12:15:00Z",
+    "initials": "DK"
+  },
+  {
+    "id": 5,
+    "name": "Lisa Wang",
+    "location": "Boston, MA",
+    "votes": 165,
+    "rating": 4.5,
+    "rank": 5,
+    "date": "2024-01-15T16:40:00Z",
+    "initials": "LW"
+  },
+  {
+    "id": 6,
+    "name": "Alex Turner",
+    "location": "Chicago, IL",
+    "votes": 148,
+    "rating": 4.4,
+    "rank": 6,
+    "date": "2024-01-15T11:30:00Z",
+    "initials": "AT"
+  },
+  {
+    "id": 7,
+    "name": "Maria Garcia",
+    "location": "Miami, FL",
+    "votes": 132,
+    "rating": 4.3,
+    "rank": 7,
+    "date": "2024-01-15T17:15:00Z",
+    "initials": "MG"
+  },
+  {
+    "id": 8,
+    "name": "James Wilson",
+    "location": "Denver, CO",
+    "votes": 118,
+    "rating": 4.2,
+    "rank": 8,
+    "date": "2024-01-15T14:00:00Z",
+    "initials": "JW"
+  },
+  {
+    "id": 9,
+    "name": "Sophia Lee",
+    "location": "Portland, OR",
+    "votes": 105,
+    "rating": 4.1,
+    "rank": 9,
+    "date": "2024-01-15T15:45:00Z",
+    "initials": "SL"
+  },
+  {
+    "id": 10,
+    "name": "Robert Brown",
+    "location": "Phoenix, AZ",
+    "votes": 92,
+    "rating": 4.0,
+    "rank": 10,
+    "date": "2024-01-15T13:20:00Z",
+    "initials": "RB"
+  }
+]
